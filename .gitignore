@@ -1,0 +1,20 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+# Build results
+bin/
+obj/
+
+# Opcional - para garantir qualquer nível de pasta
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+
+# Arquivos de usuário
+*.user
+*.suo
+*.userosscache
+*.sln.docstates

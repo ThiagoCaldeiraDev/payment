@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="MongoDB.Driver" Version="3.4.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PaymentSystem.PaymentApi.Application\PaymentSystem.PaymentApi.Application.csproj" />
+    <ProjectReference Include="..\PaymentSystem.PaymentApi.Infra.Data\PaymentSystem.PaymentApi.Infra.Data.csproj" />
+    <ProjectReference Include="..\PaymentSystem.PaymentApi.Infra.External\PaymentSystem.PaymentApi.Infra.External.csproj" />
+  </ItemGroup>
+
+</Project>
